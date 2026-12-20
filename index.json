@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-20.2",
-  "generatedAt": "2026-12-20T21:00:00+09:00",
+  "contentVersion": "2026-12-21.1",
+  "generatedAt": "2026-12-21T09:00:00+09:00",
   "categories": [
     {
       "id": "year_end_tax",
@@ -84,14 +84,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-20",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "readingMinutes": 5,
       "featured": false,
       "body": {
         "path": "articles/ep002-deduction-vs-tax-credit/index.html",
         "format": "html-restricted-v1",
-        "sha256": "4e92813938a74cac995d580aa759339362ad8740c8f7c284246ab5d095a16db8",
-        "bytes": 9078
+        "sha256": "98fa2250fad77a300d0eea574c72f1b692e87291e95db5e952459ff6da7ce945",
+        "bytes": 10451
       },
       "sources": [
         {
@@ -125,6 +125,7 @@
         "label": "카드 소득공제 추정해 보기"
       },
       "disclaimer": "본문의 금액은 가상의 예시이며 지방소득세는 제외했어요. 세무 자문이 아니며 요건과 한도는 해마다 바뀔 수 있어요.",
+      "originalUrl": "https://wise-spending.tistory.com/2",
       "thumbnail": {
         "path": "articles/ep002-deduction-vs-tax-credit/img/thumb.webp",
         "width": 960,
@@ -147,14 +148,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-20",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "readingMinutes": 4,
       "featured": false,
       "body": {
         "path": "articles/ep003-credit-vs-debit-card/index.html",
         "format": "html-restricted-v1",
-        "sha256": "63b1eb1b33cb85042558c4f42da2a74a9584d4531ba6195a01fadc8db14c7cc5",
-        "bytes": 7156
+        "sha256": "1ee94a2606071d91fa5f99e4e2d1e3a48b3f9e9ad482ac7682d613d0692385c2",
+        "bytes": 8786
       },
       "sources": [
         {
@@ -205,14 +206,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-20",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": false,
       "body": {
         "path": "articles/ep004-why-salary-not-saved/index.html",
         "format": "html-restricted-v1",
-        "sha256": "d7d4a17d42cf995a805357562ebe86edab93b424256ceb84c0654cf3e350d2e0",
-        "bytes": 5023
+        "sha256": "5b5d16e4d5985d1602dcd2ab56025169fdd244633a7471f1203b93e21f587d4e",
+        "bytes": 6537
       },
       "sources": [],
       "related": [
@@ -247,14 +248,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-20",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": false,
       "body": {
         "path": "articles/ep005-why-keep-ledger/index.html",
         "format": "html-restricted-v1",
-        "sha256": "d648d7d8bf254be1ae96153290507fe9d5a59bc74ae91575846b418d45ad2813",
-        "bytes": 5386
+        "sha256": "81e28e375816a9588ff851af4358b924cecec482246f41c220f27d5299d16742",
+        "bytes": 6773
       },
       "sources": [],
       "related": [
@@ -289,14 +290,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-20",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": false,
       "body": {
         "path": "articles/ep006-do-we-need-budget/index.html",
         "format": "html-restricted-v1",
-        "sha256": "d4abb82b25e08d3fbb7b3c26fa45240eb7ca2e76aa49084a69fc1220a96b5db3",
-        "bytes": 4680
+        "sha256": "b0a796fa9d15c80254db92a87b0fdfc8138b657bcedd4c9457300cbd9245fb4e",
+        "bytes": 6189
       },
       "sources": [],
       "related": [
