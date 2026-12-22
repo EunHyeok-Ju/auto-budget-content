@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-23.1",
-  "generatedAt": "2026-12-21T09:00:00+09:00",
+  "contentVersion": "2026-12-23.2",
+  "generatedAt": "2026-12-23T01:16:32+09:00",
   "categories": [
     {
       "id": "year_end_tax",
@@ -36,14 +36,14 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-10",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-23",
       "readingMinutes": 4,
       "featured": true,
       "body": {
         "path": "articles/ep001-why-year-end-tax/index.html",
         "format": "html-restricted-v1",
-        "sha256": "0bc4a4c43ab6272ca54358e0a276f283a5e938c03f068bfe01a9253275728501",
-        "bytes": 7496
+        "sha256": "d18d013c61b39195c43eeb363bba1a5564ce31ca78a1b3c0d012fe8421f93ff3",
+        "bytes": 9453
       },
       "sources": [
         {
@@ -65,9 +65,9 @@
       "thumbnail": {
         "path": "articles/ep001-why-year-end-tax/img/thumb.webp",
         "width": 960,
-        "height": 540,
-        "bytes": 33810,
-        "alt": "현명한 소비 연말정산 이야기 EP.01 대표 이미지: 지갑, 달력, 급여명세서"
+        "height": 536,
+        "bytes": 28310,
+        "alt": "연말정산, 우리는 왜 하는 걸까요? 대표 이미지: 지갑, 달력, 급여명세서와 동전"
       }
     },
     {
@@ -302,7 +302,8 @@
       },
       "sources": [],
       "related": [
-        "ep005-why-keep-ledger"
+        "ep005-why-keep-ledger",
+        "ep007-fixed-costs-subscriptions"
       ],
       "action": {
         "type": "screen",
@@ -316,6 +317,132 @@
         "height": 536,
         "bytes": 38814,
         "alt": "예산 관리는 꼭 해야 할까요? 대표 이미지: 노트, 원그래프, 저금통"
+      }
+    },
+    {
+      "id": "ep007-fixed-costs-subscriptions",
+      "legacyIds": [],
+      "status": "published",
+      "title": "매달 나가는 돈, 한 번쯤 점검해 봤나요?",
+      "summary": "월세·통신비 같은 고정비와 작아서 놓치기 쉬운 구독을 가상의 예시로 나눠 보고, 하나만 정리하는 가벼운 점검 방법을 알아봐요.",
+      "category": "money_management",
+      "tags": [
+        "고정비",
+        "구독",
+        "돈 관리"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep007-fixed-costs-subscriptions/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "379ad84b32d6f22ca35c1f48d404d83765975e470ce13228bfba00d84bb036f5",
+        "bytes": 6693
+      },
+      "sources": [],
+      "related": [
+        "ep006-do-we-need-budget",
+        "ep008-emergency-fund-parking"
+      ],
+      "action": {
+        "type": "screen",
+        "target": "LEDGER",
+        "label": "가계부 열어 보기"
+      },
+      "disclaimer": "본문의 금액은 가상의 예시이며 특정 서비스의 실제 요금이 아니에요.",
+      "thumbnail": {
+        "path": "articles/ep007-fixed-costs-subscriptions/img/thumb.webp",
+        "width": 960,
+        "height": 536,
+        "bytes": 35898,
+        "alt": "매달 나가는 돈, 한 번쯤 점검해 봤나요? 대표 이미지: 반복 결제 달력, 구독 아이콘, 동전"
+      }
+    },
+    {
+      "id": "ep008-emergency-fund-parking",
+      "legacyIds": [],
+      "status": "published",
+      "title": "갑자기 돈이 필요할 때, 비상금은 어디에 둘까요?",
+      "summary": "언제 얼마가 필요할지 모르는 비상금이 무엇인지, 얼마를 어떻게 생각해 볼지, 어디에 둘 때 무엇을 확인할지 가상의 예시로 알아봐요.",
+      "category": "money_management",
+      "tags": [
+        "비상금",
+        "파킹통장",
+        "돈 관리"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep008-emergency-fund-parking/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "875645e9e49118e0ac23c3e81fb594f89b90ec87d278e737d6fe15222f6d65ea",
+        "bytes": 6443
+      },
+      "sources": [],
+      "related": [
+        "ep007-fixed-costs-subscriptions",
+        "ep009-card-benefit-trap"
+      ],
+      "action": {
+        "type": "screen",
+        "target": "HOME",
+        "label": "홈에서 이번 달 확인하기"
+      },
+      "disclaimer": "본문 금액은 가상의 예시이며 권장 목표가 아니에요. 특정 금융회사·상품을 추천하지 않으며 금리·보호 한도는 공식 안내로 확인해 주세요.",
+      "thumbnail": {
+        "path": "articles/ep008-emergency-fund-parking/img/thumb.webp",
+        "width": 960,
+        "height": 536,
+        "bytes": 25936,
+        "alt": "갑자기 돈이 필요할 때, 비상금은 어디에 둘까요? 대표 이미지: 우산 아래 동전 더미와 금고"
+      }
+    },
+    {
+      "id": "ep009-card-benefit-trap",
+      "legacyIds": [],
+      "status": "published",
+      "title": "카드 혜택을 받으려다 더 쓰고 있지는 않나요?",
+      "summary": "혜택을 받으려고 실적을 채우다 오히려 지출이 늘 수 있는 상황을 가상의 숫자와 순혜택 계산으로 살펴봐요.",
+      "category": "cards",
+      "tags": [
+        "카드 실적",
+        "신용카드",
+        "순혜택"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-23",
+      "updatedAt": "2026-12-23",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep009-card-benefit-trap/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "7cc8c7e55e19d6d1ac0b41bfeda2fd2f71449e6b0401bc9049b839693f5976fe",
+        "bytes": 5452
+      },
+      "sources": [],
+      "related": [
+        "ep008-emergency-fund-parking",
+        "ep003-credit-vs-debit-card"
+      ],
+      "action": {
+        "type": "calculator",
+        "target": "card_comparison",
+        "label": "신용카드·체크카드 혜택 비교해 보기"
+      },
+      "disclaimer": "본문 금액은 가상의 예시이며 특정 카드 상품의 조건이 아니에요.",
+      "thumbnail": {
+        "path": "articles/ep009-card-benefit-trap/img/thumb.webp",
+        "width": 960,
+        "height": 536,
+        "bytes": 29372,
+        "alt": "카드 혜택을 받으려다 더 쓰고 있지는 않나요? 대표 이미지: 신용카드, 동전 계단, 혜택 쿠폰"
       }
     }
   ]
