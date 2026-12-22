@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-21.1",
+  "contentVersion": "2026-12-23.1",
   "generatedAt": "2026-12-21T09:00:00+09:00",
   "categories": [
     {
@@ -190,7 +190,8 @@
         "height": 536,
         "bytes": 34748,
         "alt": "신용카드보다 체크카드가 정말 유리할까요? 대표 이미지: 신용카드와 체크카드"
-      }
+      },
+      "originalUrl": "https://wise-spending.tistory.com/3"
     },
     {
       "id": "ep004-why-salary-not-saved",
