@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-23.2",
+  "contentVersion": "2026-12-23.3",
   "generatedAt": "2026-12-23T01:16:32+09:00",
   "categories": [
     {
@@ -233,7 +233,8 @@
         "height": 536,
         "bytes": 47432,
         "alt": "월급은 들어오는데 왜 돈은 모이지 않을까요? 대표 이미지: 지갑에서 흘러나가는 돈"
-      }
+      },
+      "originalUrl": "https://wise-spending.tistory.com/4"
     },
     {
       "id": "ep005-why-keep-ledger",
@@ -275,7 +276,8 @@
         "height": 536,
         "bytes": 48484,
         "alt": "가계부는 왜 작성해야 할까요? 대표 이미지: 펼쳐진 가계부와 스마트폰"
-      }
+      },
+      "originalUrl": "https://wise-spending.tistory.com/5"
     },
     {
       "id": "ep006-do-we-need-budget",
@@ -317,7 +319,8 @@
         "height": 536,
         "bytes": 38814,
         "alt": "예산 관리는 꼭 해야 할까요? 대표 이미지: 노트, 원그래프, 저금통"
-      }
+      },
+      "originalUrl": "https://wise-spending.tistory.com/6"
     },
     {
       "id": "ep007-fixed-costs-subscriptions",
