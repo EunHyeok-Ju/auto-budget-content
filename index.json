@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-23.3",
-  "generatedAt": "2026-12-23T01:16:32+09:00",
+  "contentVersion": "2026-12-24.1",
+  "generatedAt": "2026-12-24T23:29:38+09:00",
   "categories": [
     {
       "id": "year_end_tax",
@@ -42,7 +42,7 @@
       "body": {
         "path": "articles/ep001-why-year-end-tax/index.html",
         "format": "html-restricted-v1",
-        "sha256": "d18d013c61b39195c43eeb363bba1a5564ce31ca78a1b3c0d012fe8421f93ff3",
+        "sha256": "4df31169b1f05fac8dc84da3a849c7bb7f1da82ad50b8ad83c77edd6808e2cc6",
         "bytes": 9453
       },
       "sources": [
@@ -64,9 +64,9 @@
       "originalUrl": "https://wise-spending.tistory.com/1",
       "thumbnail": {
         "path": "articles/ep001-why-year-end-tax/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 28310,
+        "width": 1200,
+        "height": 675,
+        "bytes": 68460,
         "alt": "연말정산, 우리는 왜 하는 걸까요? 대표 이미지: 지갑, 달력, 급여명세서와 동전"
       }
     },
@@ -90,7 +90,7 @@
       "body": {
         "path": "articles/ep002-deduction-vs-tax-credit/index.html",
         "format": "html-restricted-v1",
-        "sha256": "98fa2250fad77a300d0eea574c72f1b692e87291e95db5e952459ff6da7ce945",
+        "sha256": "3ee4b4bb540c142c6aff1b3df5338eae2d94952480eaede39dc54edb3545ce44",
         "bytes": 10451
       },
       "sources": [
@@ -128,9 +128,9 @@
       "originalUrl": "https://wise-spending.tistory.com/2",
       "thumbnail": {
         "path": "articles/ep002-deduction-vs-tax-credit/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 40754,
+        "width": 1200,
+        "height": 675,
+        "bytes": 49278,
         "alt": "소득공제와 세액공제, 뭐가 다른 걸까요? 대표 이미지: 저울과 계산기, 동전"
       }
     },
@@ -154,7 +154,7 @@
       "body": {
         "path": "articles/ep003-credit-vs-debit-card/index.html",
         "format": "html-restricted-v1",
-        "sha256": "1ee94a2606071d91fa5f99e4e2d1e3a48b3f9e9ad482ac7682d613d0692385c2",
+        "sha256": "545af97e22eaf3e53151b3eafbcb3b2545dc4f964edeacbdc260f3f103c24b07",
         "bytes": 8786
       },
       "sources": [
@@ -186,9 +186,9 @@
       "disclaimer": "본문의 금액은 모두 가상의 예시이며 세무 자문이 아닙니다. 전통시장·대중교통 등 별도 공제율과 추가 한도는 최신 국세청 안내를 확인해 주세요.",
       "thumbnail": {
         "path": "articles/ep003-credit-vs-debit-card/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 34748,
+        "width": 1200,
+        "height": 675,
+        "bytes": 56192,
         "alt": "신용카드보다 체크카드가 정말 유리할까요? 대표 이미지: 신용카드와 체크카드"
       },
       "originalUrl": "https://wise-spending.tistory.com/3"
@@ -213,7 +213,7 @@
       "body": {
         "path": "articles/ep004-why-salary-not-saved/index.html",
         "format": "html-restricted-v1",
-        "sha256": "5b5d16e4d5985d1602dcd2ab56025169fdd244633a7471f1203b93e21f587d4e",
+        "sha256": "faa8b0be6c8af6e1fa249912b4c76efdc7e6ed7c2a9e93b148c65a0e24e1a081",
         "bytes": 6537
       },
       "sources": [],
@@ -229,9 +229,9 @@
       "disclaimer": "위 금액과 배분은 이해를 위한 가상의 생활 사례로, 실제 평균 통계나 권장 비율이 아니에요.",
       "thumbnail": {
         "path": "articles/ep004-why-salary-not-saved/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 47432,
+        "width": 1200,
+        "height": 675,
+        "bytes": 61714,
         "alt": "월급은 들어오는데 왜 돈은 모이지 않을까요? 대표 이미지: 지갑에서 흘러나가는 돈"
       },
       "originalUrl": "https://wise-spending.tistory.com/4"
@@ -256,7 +256,7 @@
       "body": {
         "path": "articles/ep005-why-keep-ledger/index.html",
         "format": "html-restricted-v1",
-        "sha256": "81e28e375816a9588ff851af4358b924cecec482246f41c220f27d5299d16742",
+        "sha256": "7022cc62307e170c5013f0336e3ddb7c84e1d77083f5775d61d0a461eb251580",
         "bytes": 6773
       },
       "sources": [],
@@ -272,9 +272,9 @@
       "disclaimer": "본문은 가상의 사례와 생활 속 기록 방법을 설명한 글이에요.",
       "thumbnail": {
         "path": "articles/ep005-why-keep-ledger/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 48484,
+        "width": 1200,
+        "height": 675,
+        "bytes": 69614,
         "alt": "가계부는 왜 작성해야 할까요? 대표 이미지: 펼쳐진 가계부와 스마트폰"
       },
       "originalUrl": "https://wise-spending.tistory.com/5"
@@ -299,7 +299,7 @@
       "body": {
         "path": "articles/ep006-do-we-need-budget/index.html",
         "format": "html-restricted-v1",
-        "sha256": "b0a796fa9d15c80254db92a87b0fdfc8138b657bcedd4c9457300cbd9245fb4e",
+        "sha256": "6133a57d1c1d38877dd68a52403229b14b3e7290805bf1c8ee4664711c35d9fb",
         "bytes": 6189
       },
       "sources": [],
@@ -315,9 +315,9 @@
       "disclaimer": "본문 수치는 가상의 예산 관리 사례이며 특정 예산 배분을 권장하는 것은 아니에요.",
       "thumbnail": {
         "path": "articles/ep006-do-we-need-budget/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 38814,
+        "width": 1200,
+        "height": 675,
+        "bytes": 44084,
         "alt": "예산 관리는 꼭 해야 할까요? 대표 이미지: 노트, 원그래프, 저금통"
       },
       "originalUrl": "https://wise-spending.tistory.com/6"
