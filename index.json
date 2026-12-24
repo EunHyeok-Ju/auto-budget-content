@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-25.1",
-  "generatedAt": "2026-12-25T02:16:41+09:00",
+  "contentVersion": "2026-12-25.2",
+  "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
       "id": "year_end_tax",
@@ -32,6 +32,11 @@
       "id": "tax_saving",
       "label": "절세",
       "sortOrder": 6
+    },
+    {
+      "id": "spending_habits",
+      "label": "절약·소비 습관",
+      "sortOrder": 7
     }
   ],
   "articles": [
@@ -729,6 +734,416 @@
         "height": 675,
         "bytes": 48136,
         "alt": "ISA, 절세 통장이라는데 무엇이 다를까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep014-insurance-check",
+      "legacyIds": [],
+      "status": "published",
+      "title": "매달 내는 보험료, 무엇을 보장받는지 알고 있나요?",
+      "summary": "매달 나가는 보험료를 해지하기 전에 무엇을 보장받는지 목록으로 점검하는 방법을 가상의 예시로 알아봐요.",
+      "category": "money_management",
+      "tags": [
+        "보험료",
+        "고정비",
+        "세액공제"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep014-insurance-check/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "74ffbb35c0c9fa7e7cde133c410ae1796a0c3e01bee3f98b45df7c50ae92c64d",
+        "bytes": 5803
+      },
+      "sources": [
+        {
+          "label": "국가법령정보센터 – 소득세법 제59조의4(보험료 세액공제)",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C59%EC%A1%B0%EC%9D%984",
+          "note": "연 100만 원·12% · 확인일: 2026-12-24"
+        },
+        {
+          "label": "금융감독원 파인 – 보험금 청구 안내(실손 비례보상)",
+          "url": "https://fine.fss.or.kr/main/prc/is/sub/is017.jsp?menuNo=900423",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "한국신용정보원 – 크레딧포유",
+          "url": "https://www.credit4u.or.kr",
+          "note": "보험 가입 내역 조회 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "생명·손해보험협회 – 내보험찾아줌",
+          "url": "https://cont.insure.or.kr",
+          "note": "가입 내역·숨은 보험금 · 확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep013-isa-basics",
+        "ep015-year-end-spending-review"
+      ],
+      "disclaimer": "이 글은 일반적인 정보이며 특정 보험의 가입·해지를 권유하지 않아요. 필요한 보장은 건강, 가족, 소득에 따라 달라요. 계약을 바꾸기 전에는 약관과 보험회사 안내를 확인하고 필요하면 전문가와 상담하세요. 본문의 금액은 가상의 예시이며 실제 보험료가 아니에요.",
+      "thumbnail": {
+        "path": "articles/ep014-insurance-check/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 36592,
+        "alt": "매달 내는 보험료, 무엇을 보장받는지 알고 있나요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep015-year-end-spending-review",
+      "legacyIds": [],
+      "status": "published",
+      "title": "올해 나는 어디에 돈을 썼을까요? 1년 결산과 내년 예산",
+      "summary": "1년치 지출을 큰 묶음으로 모아 돌아보고, 한두 항목만 바꿔 내년 예산을 세우는 방법을 가상의 예시로 살펴봐요.",
+      "category": "spending_habits",
+      "tags": [
+        "연말 결산",
+        "예산",
+        "소비 습관"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 3,
+      "featured": false,
+      "body": {
+        "path": "articles/ep015-year-end-spending-review/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "1587acb60d3f790a6c0c5a41ee013fa61f7cf4306157ae9202dd67fcc57255fa",
+        "bytes": 5279
+      },
+      "sources": [
+        {
+          "label": "국세청 홈택스",
+          "url": "https://www.hometax.go.kr",
+          "note": "현금영수증·연말정산 자료 조회 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "금융감독원 – 금융상품한눈에",
+          "url": "https://finlife.fss.or.kr",
+          "note": "저축 상품 비교 · 확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep014-insurance-check",
+        "ep016-housing-costs"
+      ],
+      "disclaimer": "이 글은 소비를 돌아보는 방법을 소개하는 일반 정보이며 정답인 지출 비율을 제시하지 않아요. 본문의 금액은 가상의 예시이고, 적절한 예산은 소득과 가족 상황에 따라 달라요.",
+      "thumbnail": {
+        "path": "articles/ep015-year-end-spending-review/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 40118,
+        "alt": "올해 나는 어디에 돈을 썼을까요? 1년 결산과 내년 예산 대표 이미지"
+      }
+    },
+    {
+      "id": "ep016-housing-costs",
+      "legacyIds": [],
+      "status": "published",
+      "title": "월세와 전세, 내 주거비는 한 달에 얼마일까요?",
+      "summary": "월세와 전세의 한 달 주거비를 같은 기준으로 비교하고, 월세 세액공제 조건과 계약 전 확인 사항을 정리해요.",
+      "category": "money_management",
+      "tags": [
+        "월세",
+        "전세",
+        "세액공제"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 5,
+      "featured": false,
+      "body": {
+        "path": "articles/ep016-housing-costs/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "75fb0e5a91fc8fab1f81fe8f9f0c11be3991c4f0b9d41d0d18f37285e7add4e0",
+        "bytes": 6898
+      },
+      "sources": [
+        {
+          "label": "조특법 제95조의2",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C95%EC%A1%B0%EC%9D%982",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "조특법 2027년 1월 1일 시행본(법률 제22152호)",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292831&efYd=20270101",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "조특법 시행령 제95조",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C95%EC%A1%B0",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "국세청 – 월세액 세액공제",
+          "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40613&cntntsId=239025",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "주택임대차보호법 제3조",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A3%BC%ED%83%9D%EC%9E%84%EB%8C%80%EC%B0%A8%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%A0%9C3%EC%A1%B0",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "부동산 거래신고 등에 관한 법률 제6조의2",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%80%EB%8F%99%EC%82%B0%EA%B1%B0%EB%9E%98%EC%8B%A0%EA%B3%A0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%A0%9C6%EC%A1%B0%EC%9D%982",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "부동산 거래신고 등에 관한 법률 시행령 제4조의3",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EB%B6%80%EB%8F%99%EC%82%B0%EA%B1%B0%EB%9E%98%EC%8B%A0%EA%B3%A0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0%EC%8B%9C%ED%96%89%EB%A0%B9/%EC%A0%9C4%EC%A1%B0%EC%9D%983",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "인터넷등기소",
+          "url": "https://www.iros.go.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "주택도시보증공사(HUG)",
+          "url": "https://www.khug.or.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep015-year-end-spending-review",
+        "ep017-irregular-expenses"
+      ],
+      "disclaimer": "이 글은 일반적인 제도 안내이며 특정 계약 방식이나 대출을 권유하지 않아요. 세액공제와 보증금 보호는 계약 내용과 개인 상황에 따라 다르고 법이 바뀔 수 있으니 국세청, 국가법령정보센터, 관할 주민센터에서 확인해 주세요. 본문의 비교 금액과 금리는 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep016-housing-costs/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 36884,
+        "alt": "월세와 전세, 내 주거비는 한 달에 얼마일까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep017-irregular-expenses",
+      "legacyIds": [],
+      "status": "published",
+      "title": "경조사비와 명절·휴가비, 왜 매번 갑자기 느껴질까요?",
+      "summary": "경조사·명절·휴가비처럼 가끔 나가는 돈의 1년 합계를 12로 나눠 매달 준비하는 방법을 알아봐요.",
+      "category": "money_management",
+      "tags": [
+        "비정기 지출",
+        "경조사",
+        "예산"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 3,
+      "featured": false,
+      "body": {
+        "path": "articles/ep017-irregular-expenses/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "a55dd39a808247659e04165f397d793fc57331a9351a83b3851bc9c70a210155",
+        "bytes": 4776
+      },
+      "sources": [
+        {
+          "label": "한국소비자원 참가격",
+          "url": "https://www.price.go.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep016-housing-costs",
+        "ep018-monthly-bills"
+      ],
+      "disclaimer": "이 글은 지출을 미리 준비하는 방법을 소개하는 일반 정보이며 경조사비나 휴가비의 적정 금액을 제시하지 않아요. 본문의 금액은 모두 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep017-irregular-expenses/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 46214,
+        "alt": "경조사비와 명절·휴가비, 왜 매번 갑자기 느껴질까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep018-monthly-bills",
+      "legacyIds": [],
+      "status": "published",
+      "title": "통신비·관리비·전기요금, 어디서부터 줄여 볼까요?",
+      "summary": "선택약정 할인, 공개된 관리비 내역, 에너지캐시백까지 매달 고지서를 점검하는 순서를 알아봐요.",
+      "category": "spending_habits",
+      "tags": [
+        "통신비",
+        "관리비",
+        "에너지캐시백"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep018-monthly-bills/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "25ab3884190ef5d4d3340720a10f7f80465e837a8daa2497d62504c351524675",
+        "bytes": 5202
+      },
+      "sources": [
+        {
+          "label": "정책브리핑 – 휴대폰 선택약정 25% 할인 안내",
+          "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148887501",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "스마트초이스(통신요금정보포털)",
+          "url": "https://www.smartchoice.or.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "알뜰폰허브",
+          "url": "https://www.mvnohub.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "공동주택관리법 제23조",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%A0%9C23%EC%A1%B0",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "공동주택관리정보시스템(K-apt)",
+          "url": "https://www.k-apt.go.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "정책브리핑 – 2026년 하반기 에너지캐시백 확대",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148966349",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "한전 에너지마켓플레이스(EN:TER)",
+          "url": "https://en-ter.co.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep017-irregular-expenses",
+        "ep019-auto-saving-accounts"
+      ],
+      "disclaimer": "이 글은 일반적인 정보이며 특정 통신사나 요금제를 권유하지 않아요. 할인 조건과 지원 제도는 바뀔 수 있으니 통신사, 관리사무소, 한국전력의 최신 안내를 확인해 주세요. 본문의 금액 예시는 가상이에요.",
+      "thumbnail": {
+        "path": "articles/ep018-monthly-bills/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 38896,
+        "alt": "통신비·관리비·전기요금, 어디서부터 줄여 볼까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep019-auto-saving-accounts",
+      "legacyIds": [],
+      "status": "published",
+      "title": "적은 돈도 알아서 모이게, 통장을 나눠 볼까요?",
+      "summary": "통장에 역할을 붙이고 월급날 먼저 옮기는 방법과 작게 시작하는 자동저축을 가상의 예시로 살펴봐요.",
+      "category": "savings",
+      "tags": [
+        "자동저축",
+        "통장 쪼개기",
+        "월급 관리"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep019-auto-saving-accounts/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "5123bd89a64a6e58797cee4c9182de9a8917d41d9bb667516da41b05201c7134",
+        "bytes": 4883
+      },
+      "sources": [
+        {
+          "label": "정책브리핑 – 예금보호한도 1억 원 상향",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148946400",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "정책브리핑 – 어카운트인포 소개",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148917202",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "계좌정보통합관리서비스(어카운트인포)",
+          "url": "https://www.payinfo.or.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "예금보험공사",
+          "url": "https://www.kdic.or.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep018-monthly-bills",
+        "ep020-food-spending"
+      ],
+      "disclaimer": "이 글은 일반적인 저축 습관을 소개하며 특정 금융회사나 상품을 권유하지 않아요. 금리와 이용 조건은 가입 전 상품설명서로 확인해 주세요. 본문의 금액은 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep019-auto-saving-accounts/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 42404,
+        "alt": "적은 돈도 알아서 모이게, 통장을 나눠 볼까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep020-food-spending",
+      "legacyIds": [],
+      "status": "published",
+      "title": "장보기와 배달, 내 식비는 어디서 새고 있을까요?",
+      "summary": "배달 한 번의 실제 비용과 버려지는 음식까지 따져 보며 식비 습관을 점검하는 방법을 알아봐요.",
+      "category": "spending_habits",
+      "tags": [
+        "식비",
+        "배달비",
+        "장보기"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep020-food-spending/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "0ceafbebd05be2d9572aca46ee67288db4ac3be9a2a2414758d6a825df089818",
+        "bytes": 4820
+      },
+      "sources": [
+        {
+          "label": "정책브리핑 – 소비기한 표시제 Q&A",
+          "url": "https://www.korea.kr/news/healthView.do?newsId=148911057",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "한국소비자원 참가격",
+          "url": "https://www.price.go.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep019-auto-saving-accounts"
+      ],
+      "disclaimer": "이 글은 소비 습관을 돌아보는 일반 정보이며 특정 유통업체나 배달 서비스를 권유하지 않아요. 본문의 금액은 가상의 예시이고 실제 가격과 배달비는 지역·시기마다 달라요.",
+      "thumbnail": {
+        "path": "articles/ep020-food-spending/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 39306,
+        "alt": "장보기와 배달, 내 식비는 어디서 새고 있을까요? 대표 이미지"
       }
     }
   ]
