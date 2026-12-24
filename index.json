@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-24.1",
-  "generatedAt": "2026-12-24T23:29:38+09:00",
+  "contentVersion": "2026-12-25.1",
+  "generatedAt": "2026-12-25T02:16:41+09:00",
   "categories": [
     {
       "id": "year_end_tax",
@@ -17,6 +17,21 @@
       "id": "money_management",
       "label": "월급·돈관리",
       "sortOrder": 3
+    },
+    {
+      "id": "savings",
+      "label": "저축·목돈",
+      "sortOrder": 4
+    },
+    {
+      "id": "housing",
+      "label": "내 집 마련",
+      "sortOrder": 5
+    },
+    {
+      "id": "tax_saving",
+      "label": "절세",
+      "sortOrder": 6
     }
   ],
   "articles": [
@@ -336,16 +351,22 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-23",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
       "body": {
         "path": "articles/ep007-fixed-costs-subscriptions/index.html",
         "format": "html-restricted-v1",
-        "sha256": "379ad84b32d6f22ca35c1f48d404d83765975e470ce13228bfba00d84bb036f5",
-        "bytes": 6693
+        "sha256": "1f11d5dbd970f3bddcfe89af5bf20cb8a9790c8a0a5f909c5c0300382841ff1d",
+        "bytes": 6965
       },
-      "sources": [],
+      "sources": [
+        {
+          "label": "정책브리핑 – 정기결제 증액·유료 전환 전 소비자 동의(공정거래위원회)",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148939436",
+          "note": "2025년 2월 14일 시행 · 확인일: 2026-12-24"
+        }
+      ],
       "related": [
         "ep006-do-we-need-budget",
         "ep008-emergency-fund-parking"
@@ -358,9 +379,9 @@
       "disclaimer": "본문의 금액은 가상의 예시이며 특정 서비스의 실제 요금이 아니에요.",
       "thumbnail": {
         "path": "articles/ep007-fixed-costs-subscriptions/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 35898,
+        "width": 1200,
+        "height": 675,
+        "bytes": 51464,
         "alt": "매달 나가는 돈, 한 번쯤 점검해 봤나요? 대표 이미지: 반복 결제 달력, 구독 아이콘, 동전"
       }
     },
@@ -378,16 +399,27 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-23",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
       "body": {
         "path": "articles/ep008-emergency-fund-parking/index.html",
         "format": "html-restricted-v1",
-        "sha256": "875645e9e49118e0ac23c3e81fb594f89b90ec87d278e737d6fe15222f6d65ea",
-        "bytes": 6443
+        "sha256": "8a9bd2e360429a648ab11704d5d711555f478786dc56000655a98c7702999089",
+        "bytes": 6608
       },
-      "sources": [],
+      "sources": [
+        {
+          "label": "정책브리핑 – 예금보호한도 1억 원 상향",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148946400",
+          "note": "2025년 9월 1일 시행 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "예금보험공사 – 예금자보호제도",
+          "url": "https://www.kdic.or.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
       "related": [
         "ep007-fixed-costs-subscriptions",
         "ep009-card-benefit-trap"
@@ -400,9 +432,9 @@
       "disclaimer": "본문 금액은 가상의 예시이며 권장 목표가 아니에요. 특정 금융회사·상품을 추천하지 않으며 금리·보호 한도는 공식 안내로 확인해 주세요.",
       "thumbnail": {
         "path": "articles/ep008-emergency-fund-parking/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 25936,
+        "width": 1200,
+        "height": 675,
+        "bytes": 47898,
         "alt": "갑자기 돈이 필요할 때, 비상금은 어디에 둘까요? 대표 이미지: 우산 아래 동전 더미와 금고"
       }
     },
@@ -420,13 +452,13 @@
       ],
       "contentType": "article",
       "publishedAt": "2026-12-23",
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
       "body": {
         "path": "articles/ep009-card-benefit-trap/index.html",
         "format": "html-restricted-v1",
-        "sha256": "7cc8c7e55e19d6d1ac0b41bfeda2fd2f71449e6b0401bc9049b839693f5976fe",
+        "sha256": "f38eff2284217d225ccada3560ed09565d3f2f02b2aa597b385eb3e312468246",
         "bytes": 5452
       },
       "sources": [],
@@ -442,10 +474,261 @@
       "disclaimer": "본문 금액은 가상의 예시이며 특정 카드 상품의 조건이 아니에요.",
       "thumbnail": {
         "path": "articles/ep009-card-benefit-trap/img/thumb.webp",
-        "width": 960,
-        "height": 536,
-        "bytes": 29372,
+        "width": 1200,
+        "height": 675,
+        "bytes": 42888,
         "alt": "카드 혜택을 받으려다 더 쓰고 있지는 않나요? 대표 이미지: 신용카드, 동전 계단, 혜택 쿠폰"
+      }
+    },
+    {
+      "id": "ep010-deposit-vs-savings",
+      "legacyIds": [],
+      "status": "published",
+      "title": "예금과 적금, 같은 금리인데 이자는 왜 다를까요?",
+      "summary": "같은 금리라도 예금과 적금의 이자가 다른 이유를 가상의 120만 원 예시로 비교하고, 가입 전 확인할 네 가지를 살펴봐요.",
+      "category": "savings",
+      "tags": [
+        "예금",
+        "적금",
+        "이자 계산"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep010-deposit-vs-savings/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "2467ceb4daef19bbda39949a36526d30998fb233edbdb73d50e8b86d4b075d01",
+        "bytes": 6046
+      },
+      "sources": [
+        {
+          "label": "국가법령정보센터 – 소득세법 제129조(원천징수세율)",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C129%EC%A1%B0",
+          "note": "이자소득 14% · 확인일: 2026-12-24"
+        },
+        {
+          "label": "국가법령정보센터 – 지방세법 제103조의13",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%A0%9C103%EC%A1%B0%EC%9D%9813",
+          "note": "소득세의 10% · 확인일: 2026-12-24"
+        },
+        {
+          "label": "정책브리핑 – 예금보호한도 1억 원 상향",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148946400",
+          "note": "2025년 9월 1일 시행 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "예금보험공사 – 예금자보호제도",
+          "url": "https://www.kdic.or.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "금융감독원 – 금융상품한눈에",
+          "url": "https://finlife.fss.or.kr",
+          "note": "상품 비교 · 확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep009-card-benefit-trap",
+        "ep011-next-lump-sum"
+      ],
+      "disclaimer": "이 글은 이해를 돕기 위한 일반 정보이며 특정 금융회사나 상품의 가입을 권유하지 않아요. 금리·세금·보호 한도는 시기와 개인 상황에 따라 다를 수 있으니 가입 전 상품설명서와 공식 안내를 확인해 주세요. 본문의 금액과 금리는 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep010-deposit-vs-savings/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 51668,
+        "alt": "예금과 적금, 같은 금리인데 이자는 왜 다를까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep011-next-lump-sum",
+      "legacyIds": [],
+      "status": "published",
+      "title": "비상금을 모았다면, 다음 목돈은 어떻게 나눠 둘까요?",
+      "summary": "비상금 다음의 목돈을 '언제 쓸지'로 나누고 만기를 분산하는 방법을 가상의 예시로 알아봐요.",
+      "category": "savings",
+      "tags": [
+        "목돈 관리",
+        "만기 분산",
+        "비상금"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 4,
+      "featured": false,
+      "body": {
+        "path": "articles/ep011-next-lump-sum/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "7daab67e2a4cfbe5d5f1e94fe0ee23fab05f0bcdd8257c521dbc98cad1750b9d",
+        "bytes": 5622
+      },
+      "sources": [
+        {
+          "label": "정책브리핑 – 예금보호한도 1억 원 상향",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148946400",
+          "note": "2025년 9월 1일 시행 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "예금보험공사 – 예금자보호제도",
+          "url": "https://www.kdic.or.kr",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "금융감독원 – 금융상품한눈에",
+          "url": "https://finlife.fss.or.kr",
+          "note": "상품 비교 · 확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep010-deposit-vs-savings",
+        "ep012-housing-subscription"
+      ],
+      "disclaimer": "이 글은 일반적인 정보이며 특정 상품이나 투자를 권유하지 않아요. 예금이 아닌 금융상품은 원금을 잃을 수 있고, 결정과 책임은 본인에게 있어요. 금리와 보호 제도는 바뀔 수 있으니 공식 안내를 확인해 주세요. 본문의 금액과 금리는 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep011-next-lump-sum/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 48560,
+        "alt": "비상금을 모았다면, 다음 목돈은 어떻게 나눠 둘까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep012-housing-subscription",
+      "legacyIds": [],
+      "status": "published",
+      "title": "청약통장, 만들어만 두면 될까요?",
+      "summary": "청약통장이 하는 일, 월 납입 인정액, 소득공제 요건과 추징 조건을 처음 시작하는 눈높이에서 정리해요.",
+      "category": "housing",
+      "tags": [
+        "청약통장",
+        "주택청약",
+        "소득공제"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 5,
+      "featured": false,
+      "body": {
+        "path": "articles/ep012-housing-subscription/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "790ded89476b4c433f203ef3c88c17d3c0d1d587f6f580d1ac20ce2960ac8f00",
+        "bytes": 6413
+      },
+      "sources": [
+        {
+          "label": "국가법령정보센터 – 조세특례제한법 제87조(청약 소득공제·추징)",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C87%EC%A1%B0",
+          "note": "확인일: 2026-12-24"
+        },
+        {
+          "label": "국세청 – 주택마련저축 소득공제 안내",
+          "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40610&cntntsId=239022",
+          "note": "총급여·세대 요건 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "주택도시기금 – 주택청약종합저축",
+          "url": "https://nhuf.molit.go.kr/FP/FP07/FP0701/FP07010101.jsp",
+          "note": "납입 범위·예금자보호 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "주택도시기금 – 청년 주택드림 청약통장",
+          "url": "https://nhuf.molit.go.kr/FP/FP07/FP0701/FP07010301.jsp",
+          "note": "가입 조건 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "정책브리핑 – 청약통장 제도 개선",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148934374",
+          "note": "2024년 11월 월 인정액 25만 원 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "청약홈(한국부동산원)",
+          "url": "https://www.applyhome.co.kr",
+          "note": "모집공고 확인 · 확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep011-next-lump-sum",
+        "ep013-isa-basics"
+      ],
+      "disclaimer": "이 글은 일반적인 제도 안내이며 당첨이나 세금 혜택을 보장하지 않아요. 청약 자격과 세제 요건은 모집공고·지역·가구 상황에 따라 다르고 바뀔 수 있으니 청약홈과 국세청, 가입 은행에서 확인해 주세요. 본문의 금액은 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep012-housing-subscription/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 36844,
+        "alt": "청약통장, 만들어만 두면 될까요? 대표 이미지"
+      }
+    },
+    {
+      "id": "ep013-isa-basics",
+      "legacyIds": [],
+      "status": "published",
+      "title": "ISA, 절세 통장이라는데 무엇이 다를까요?",
+      "summary": "ISA가 어떤 계좌인지, 한도와 비과세 방식, 3년 유지 조건과 손실 가능성을 가상의 예시로 알아봐요.",
+      "category": "tax_saving",
+      "tags": [
+        "ISA",
+        "절세",
+        "비과세"
+      ],
+      "contentType": "article",
+      "publishedAt": "2026-12-25",
+      "updatedAt": "2026-12-25",
+      "readingMinutes": 5,
+      "featured": false,
+      "body": {
+        "path": "articles/ep013-isa-basics/index.html",
+        "format": "html-restricted-v1",
+        "sha256": "52ed187063821b200c745ce48a8428ca3a1bdb2410c40e03f4adc8f1134fd02a",
+        "bytes": 6936
+      },
+      "sources": [
+        {
+          "label": "국가법령정보센터 – 조세특례제한법 제91조의18(ISA)",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C91%EC%A1%B0%EC%9D%9818",
+          "note": "가입 대상·한도·비과세 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "국가법령정보센터 – 조세특례제한법 제129조의2",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%A0%9C129%EC%A1%B0%EC%9D%982",
+          "note": "금융소득종합과세 대상 제한 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "국가법령정보센터 – 조세특례제한법(2027년 1월 1일 시행, 법률 제22152호) 제91조의29",
+          "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292831&efYd=20270101",
+          "note": "생산적금융 ISA · 확인일: 2026-12-24"
+        },
+        {
+          "label": "국가법령정보센터 – 소득세법 제129조(원천징수세율)",
+          "url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%A0%9C129%EC%A1%B0",
+          "note": "일반 계좌 15.4% 계산 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "금융투자협회 – ISA 다모아",
+          "url": "https://isa.kofia.or.kr",
+          "note": "금융회사 비교 · 확인일: 2026-12-24"
+        },
+        {
+          "label": "예금보험공사 – 예금자보호제도",
+          "url": "https://www.kdic.or.kr",
+          "note": "확인일: 2026-12-24"
+        }
+      ],
+      "related": [
+        "ep012-housing-subscription"
+      ],
+      "disclaimer": "이 글은 일반적인 제도 안내이며 ISA 가입이나 특정 투자를 권유하지 않아요. 투자 상품은 원금을 잃을 수 있어요. 세금 혜택은 요건과 개인 상황에 따라 다르고 법이 바뀔 수 있으니 가입 전 금융회사 설명과 공식 자료를 확인해 주세요. 본문의 금액은 가상의 예시예요.",
+      "thumbnail": {
+        "path": "articles/ep013-isa-basics/img/thumb.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 48136,
+        "alt": "ISA, 절세 통장이라는데 무엇이 다를까요? 대표 이미지"
       }
     }
   ]
