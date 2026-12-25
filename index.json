@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-25.2",
+  "contentVersion": "2026-12-25.3",
   "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
@@ -463,13 +463,14 @@
       "body": {
         "path": "articles/ep009-card-benefit-trap/index.html",
         "format": "html-restricted-v1",
-        "sha256": "f38eff2284217d225ccada3560ed09565d3f2f02b2aa597b385eb3e312468246",
-        "bytes": 5452
+        "sha256": "518c735ede47d94d1adb6abc08fe456deec83e34a638159757122cac6939b5c8",
+        "bytes": 5574
       },
       "sources": [],
       "related": [
         "ep008-emergency-fund-parking",
-        "ep003-credit-vs-debit-card"
+        "ep003-credit-vs-debit-card",
+        "ep010-deposit-vs-savings"
       ],
       "action": {
         "type": "calculator",
@@ -840,6 +841,11 @@
         "height": 675,
         "bytes": 40118,
         "alt": "올해 나는 어디에 돈을 썼을까요? 1년 결산과 내년 예산 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "ANALYTICS",
+        "label": "이번 달 지출 분석 보기"
       }
     },
     {
@@ -923,6 +929,11 @@
         "height": 675,
         "bytes": 36884,
         "alt": "월세와 전세, 내 주거비는 한 달에 얼마일까요? 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "LEDGER",
+        "label": "가계부 열어 보기"
       }
     },
     {
@@ -966,6 +977,11 @@
         "height": 675,
         "bytes": 46214,
         "alt": "경조사비와 명절·휴가비, 왜 매번 갑자기 느껴질까요? 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "ANALYTICS",
+        "label": "이번 달 지출 분석 보기"
       }
     },
     {
@@ -1039,6 +1055,11 @@
         "height": 675,
         "bytes": 38896,
         "alt": "통신비·관리비·전기요금, 어디서부터 줄여 볼까요? 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "LEDGER",
+        "label": "가계부 열어 보기"
       }
     },
     {
@@ -1097,6 +1118,11 @@
         "height": 675,
         "bytes": 42404,
         "alt": "적은 돈도 알아서 모이게, 통장을 나눠 볼까요? 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "HOME",
+        "label": "홈에서 이번 달 확인하기"
       }
     },
     {
@@ -1144,6 +1170,11 @@
         "height": 675,
         "bytes": 39306,
         "alt": "장보기와 배달, 내 식비는 어디서 새고 있을까요? 대표 이미지"
+      },
+      "action": {
+        "type": "screen",
+        "target": "ANALYTICS",
+        "label": "이번 달 지출 분석 보기"
       }
     }
   ]
