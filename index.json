@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-25.3",
+  "contentVersion": "2026-12-25.4",
   "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
@@ -726,7 +726,8 @@
         }
       ],
       "related": [
-        "ep012-housing-subscription"
+        "ep012-housing-subscription",
+        "ep014-insurance-check"
       ],
       "disclaimer": "이 글은 일반적인 제도 안내이며 ISA 가입이나 특정 투자를 권유하지 않아요. 투자 상품은 원금을 잃을 수 있어요. 세금 혜택은 요건과 개인 상황에 따라 다르고 법이 바뀔 수 있으니 가입 전 금융회사 설명과 공식 자료를 확인해 주세요. 본문의 금액은 가상의 예시예요.",
       "thumbnail": {
