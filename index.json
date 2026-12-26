@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-26.2",
+  "contentVersion": "2026-12-26.3",
   "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
@@ -40,7 +40,7 @@
         "13월의 월급"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-10",
       "updatedAt": "2026-12-23",
       "readingMinutes": 4,
       "featured": true,
@@ -125,7 +125,7 @@
         "연말정산"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-20",
       "updatedAt": "2026-12-21",
       "readingMinutes": 5,
       "featured": false,
@@ -226,7 +226,7 @@
         "카드 소득공제"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-20",
       "updatedAt": "2026-12-21",
       "readingMinutes": 4,
       "featured": false,
@@ -322,7 +322,7 @@
         "고정지출"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-20",
       "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": true,
@@ -402,7 +402,7 @@
         "돈 관리"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-20",
       "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": false,
@@ -482,7 +482,7 @@
         "돈 관리"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-26",
+      "publishedAt": "2026-12-20",
       "updatedAt": "2026-12-21",
       "readingMinutes": 3,
       "featured": false,
@@ -562,7 +562,7 @@
         "돈 관리"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-23",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -647,7 +647,7 @@
         "돈 관리"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-23",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -737,7 +737,7 @@
         "순혜택"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-25",
+      "publishedAt": "2026-12-23",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -1217,7 +1217,7 @@
         "세액공제"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -1312,7 +1312,7 @@
         "소비 습관"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 3,
       "featured": true,
@@ -1402,7 +1402,7 @@
         "세액공제"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 5,
       "featured": false,
@@ -1527,7 +1527,7 @@
         "예산"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 3,
       "featured": false,
@@ -1612,7 +1612,7 @@
         "에너지캐시백"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -1727,7 +1727,7 @@
         "월급 관리"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
@@ -1827,7 +1827,7 @@
         "장보기"
       ],
       "contentType": "article",
-      "publishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
       "updatedAt": "2026-12-25",
       "readingMinutes": 4,
       "featured": false,
