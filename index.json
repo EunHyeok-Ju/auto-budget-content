@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-27.1",
+  "contentVersion": "2026-12-27.2",
   "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
@@ -723,7 +723,8 @@
           "bytes": 54190,
           "alt": "카드 5: 다음 이야기 카드 실적과 혜택의 함정. 카드 혜택, 정말 이득일까요?"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/8"
     },
     {
       "id": "ep009-card-benefit-trap",
@@ -803,7 +804,8 @@
           "bytes": 56980,
           "alt": "카드 5: 카드를 고를 때 이렇게 물어보세요. 실적은 원래 쓰는 돈으로 채워지나요? 순혜택과 제외 업종도 확인해요. 가장 좋은 것은 필요한 소비만 하는 거예요"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/9"
     },
     {
       "id": "ep010-deposit-vs-savings",
@@ -903,7 +905,8 @@
           "bytes": 51250,
           "alt": "카드 5: 다음 이야기 목돈 굴리기. 비상금 다음 돈은 어떻게 나눠 둘까요?"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/10"
     },
     {
       "id": "ep011-next-lump-sum",
@@ -993,7 +996,8 @@
           "bytes": 34964,
           "alt": "카드 5: 다음 이야기 청약통장 기초. 만들어만 두면 되는 걸까요?"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/11"
     },
     {
       "id": "ep012-housing-subscription",
@@ -1098,7 +1102,8 @@
           "bytes": 52904,
           "alt": "카드 5: 다음 이야기 ISA 절세 통장. 하나의 계좌에 담는다는 게 뭘까요?"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/12"
     },
     {
       "id": "ep013-isa-basics",
