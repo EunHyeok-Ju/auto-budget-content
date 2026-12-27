@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "contentVersion": "2026-12-26.3",
+  "contentVersion": "2026-12-27.1",
   "generatedAt": "2026-12-25T03:03:44+09:00",
   "categories": [
     {
@@ -632,7 +632,8 @@
           "bytes": 47142,
           "alt": "카드 5: 다음 이야기 비상금과 파킹통장. 갑자기 돈이 필요할 때 어디에 둘까요?"
         }
-      ]
+      ],
+      "originalUrl": "https://wise-spending.tistory.com/7"
     },
     {
       "id": "ep008-emergency-fund-parking",
